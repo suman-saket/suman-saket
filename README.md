@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 I am a software engineer passionate about BackEnd and applied AI and databases.
 Currently, I am a Software Engineer at Bighaat, working at the Core BackEnd Team building scalable BackEnd Services that powers million of customer requests across our App and Web Users.
 
-I have 4.5+ years Professional Software Engineering Engineering Experience wokring in fast-moving, lean engineering team where i took ownership to of problems/feature from design to production
+I have 4.5+ years Professional Software Engineering Experience wokring in fast-moving, lean engineering team where i took ownership to of problems/feature from design to production
 
 Currently Exploring
 
