@@ -28,4 +28,4 @@ Python · FastAPI · LLM APIs · RAG · Agents.
 FrontEnd
 React · JavaScript
 
-I keep diving deep into engineering details and share my learnings through blogs here https://suman-saket.github.io/Personal-Portfolio/blogs
+I keep diving deep into engineering details and share my learnings through blogs here https://suman-saket.github.io/Personal-Portfolio
