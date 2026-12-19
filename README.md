@@ -15,12 +15,12 @@ Here are some ideas to get you started:
 I am a software engineer passionate about BackEnd and applied AI and databases.
 Currently, I am a Software Engineer at Bighaat, working at the Core BackEnd Team building scalable BackEnd Services that powers million of customer requests across our App and Web Users.
 
-I have 4.5+ years Professional Software Engineering Experience wokring in fast-moving, lean engineering team where i took ownership to of problems/feature from design to production
+I have 4.5+ years Professional Software Engineering Experience wokring in fast-moving, lean engineering team where i took ownership of problems/feature from design to production
 
 Currently Exploring
 
 Backend Engineering
-Node.js ·JavaScript ·TypeScript · NestJS · Redis · MongoDB · Psql . System Design
+Node.js ·JavaScript ·TypeScript · NestJS · Redis · MongoDB · Psql .FastApi .System Design
 
 Applied AI
 Python · FastAPI · LLM APIs · RAG · Agents.
@@ -28,4 +28,4 @@ Python · FastAPI · LLM APIs · RAG · Agents.
 FrontEnd
 React · JavaScript
 
-I keep diving deep into engineering details and share my learnings through blogs here https://suman-saket.github.io/Personal-Portfolio
+I share my learnings through blogs here https://suman-saket.github.io/Personal-Portfolio
